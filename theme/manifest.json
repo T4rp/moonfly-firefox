@@ -1,0 +1,60 @@
+{
+  "manifest_version": 2,
+  "version": "4.1",
+  "name": "Moonfly",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{fc6b3544-ee78-4ebb-8e47-cc8b8c7eed99}"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "rgb(8, 8, 8)",
+      "toolbar": "rgb(8, 8, 8)",
+      "toolbar_text": "rgb(189, 189, 189)",
+      "tab_background_text": "rgb(228, 228, 228)",
+      "tab_line": "rgb(178, 206, 238)",
+      "toolbar_field": "rgb(8, 8, 8)",
+      "toolbar_field_text": "rgb(228, 228, 228)",
+      "toolbar_field_border": "rgb(189, 189, 189)",
+      "toolbar_field_border_focus": "rgb(178, 206, 238)",
+      "popup": "rgb(8, 8, 8)",
+      "popup_border": "rgb(189, 189, 189)",
+      "popup_text": "rgb(228, 228, 228)",
+      "tab_loading": "rgb(178, 206, 238)",
+      "ntp_background": "rgb(8, 8, 8)",
+      "ntp_card_background": "rgb(8, 8, 8)",
+      "ntp_text": "rgb(228, 228, 228)",
+      "sidebar": "rgb(8, 8, 8)",
+      "sidebar_text": "rgb(228, 228, 228)",
+      "sidebar_border": "rgb(189, 189, 189)",
+      "sidebar_highlight": "rgb(178, 206, 238)",
+      "sidebar_highlight_text": "rgb(8, 8, 8)"
+    }
+  },
+  "dark_theme": {
+    "colors": {
+      "frame": "rgb(8, 8, 8)",
+      "toolbar": "rgb(8, 8, 8)",
+      "toolbar_text": "rgb(189, 189, 189)",
+      "tab_background_text": "rgb(228, 228, 228)",
+      "tab_line": "rgb(178, 206, 238)",
+      "toolbar_field": "rgb(8, 8, 8)",
+      "toolbar_field_text": "rgb(228, 228, 228)",
+      "toolbar_field_border": "rgb(189, 189, 189)",
+      "toolbar_field_border_focus": "rgb(178, 206, 238)",
+      "popup": "rgb(8, 8, 8)",
+      "popup_border": "rgb(189, 189, 189)",
+      "popup_text": "rgb(228, 228, 228)",
+      "tab_loading": "rgb(178, 206, 238)",
+      "ntp_background": "rgb(8, 8, 8)",
+      "ntp_card_background": "rgb(8, 8, 8)",
+      "ntp_text": "rgb(228, 228, 228)",
+      "sidebar": "rgb(8, 8, 8)",
+      "sidebar_text": "rgb(228, 228, 228)",
+      "sidebar_border": "rgb(189, 189, 189)",
+      "sidebar_highlight": "rgb(178, 206, 238)",
+      "sidebar_highlight_text": "rgb(8, 8, 8)"
+    }
+  }
+}
